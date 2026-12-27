@@ -1,6 +1,6 @@
 \# 🚗 SmartParkingAI
 
-
+  
 
 \### AI-Powered Smart Parking Management \& Intelligent Navigation Platform
 

@@ -28,8 +28,6 @@ Unlike a basic parking reservation application, SmartParkingAI combines multiple
 
 | Resource | Details |
 
-|---|---|
-
 | Project Name | SmartParkingAI |
 
 | Project Category | AI-Powered Smart Parking Platform |
@@ -43,10 +41,6 @@ Unlike a basic parking reservation application, SmartParkingAI combines multiple
 | Project Documentation | Available in this repository |
 
 | Developer | Neeraj Chauhan |
-
-
-
-\---
 
 
 
@@ -87,11 +81,6 @@ The application combines intelligent recommendations, geographic mapping, graph-
 
 
 \*\*Discover → Recommend → Navigate → Book → Pay → Manage\*\*
-
-
-
-\---
-
 
 
 \## ✨ Key Features
@@ -846,10 +835,6 @@ Java Full Stack Developer
 
 
 \*\*Vision:\*\* Making parking smarter, simpler and more intelligent through technology.
-
-
-
-\---
 
 
 

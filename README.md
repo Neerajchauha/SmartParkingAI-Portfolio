@@ -472,7 +472,20 @@ A centralized administrative interface supports platform-level management.
 
 \---
 
+## 🖥️ Application Screenshots
 
+Explore the user interfaces and major modules of SmartParkingAI through the application screenshot gallery.
+
+The gallery covers:
+
+- Customer Dashboard and User Management
+- Parking Owner and Facility Management
+- Administrative Dashboard and Analytics
+- AI-Based Parking Demand Analysis
+- Parking Discovery and Booking Workflows
+- Intelligent Navigation and Payment Interfaces
+
+**[View Complete Application Screenshot Gallery](SCREENSHOTS.md)**
 
 \## 🏗️ Application Architecture
 
